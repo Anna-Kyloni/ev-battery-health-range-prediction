@@ -16,10 +16,10 @@ Accurate State of Health (SoH) estimation is critical for Electric Vehicle (EV) 
 
 The pipeline compares an ensemble tree-based baseline with a temporal recurrent neural network designed for sequential degradation tracking.
 
-| Model Architecture | Input Strategy | RMSE | $R^2$ Score |
-| :--- | :--- | :---: | :---: |
-| **Random Forest Regressor** (Baseline) | Scaled Tabular Features | ~0.0031 | 0.9934 |
-| **LSTM Neural Network** (Deep Learning) | Sliding Windows (`time_steps = 10`) | ~0.0041 | 0.9917 |
+| Model Architecture | Input Strategy | RMSE | R² Score |
+| :--- | :--- | :--- | :--- |
+| **Random Forest Regressor (Baseline)** | Scaled Tabular Features | **0.0202** | **0.9934** |
+| **LSTM Neural Network (Deep Learning)** | Sliding Windows (time_steps = 10) | **0.0763** | **0.9065** |
 
 ## Repository Structure
 
